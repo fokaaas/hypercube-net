@@ -1,0 +1,11 @@
+export const PACKET_MAX_PAYLOAD = 256;
+export const RSA_KEY_BITS = 2048;
+export const AES_KEY_SIZE = 32;
+export const HMAC_KEY_SIZE = 32;
+export const IV_SIZE = 16;
+export const PREMASTER_SIZE = 48;
+export const CLIENT_RANDOM_SIZE = 32;
+export const SERVER_RANDOM_SIZE = 32;
+export const NUM_NODES = 8;
+export const HYPERCUBE_DIMENSIONS = 3;
+export const DEMO_DELAY_MS = 500;
